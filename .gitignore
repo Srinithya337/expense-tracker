@@ -1,0 +1,18 @@
+# Virtual environments (both root and backend)
+.venv/
+venv/
+backend/venv/
+backend/.venv/
+
+# Python cache & local database
+__pycache__/
+*.pyc
+backend/expenses.db
+
+# Frontend heavy/generated folders
+frontend/node_modules/
+frontend/dist/
+
+# Secrets & OS files
+.env
+.DS_Store
